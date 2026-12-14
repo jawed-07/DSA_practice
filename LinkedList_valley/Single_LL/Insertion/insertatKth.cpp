@@ -43,7 +43,7 @@ Node* insertKthposition(Node* head,int val, int k){
     }
     
     int cnt=0;
-    Node* temp=head;
+    Node* temp=head; //head ko store kr liya hamne 
     while(temp!=NULL){
         cnt++;
         if(cnt==k-1){

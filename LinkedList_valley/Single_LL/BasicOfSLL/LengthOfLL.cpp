@@ -31,8 +31,8 @@ Node* convertArr2LL(vector<int> &arr){
 
 int lengthOfLL(Node* head){
     int cnt=0;
-    Node* temp=head;
-    while(temp){
+    Node* temp=head; //Head khoye nhi esliye hmne store kr liye
+    while(temp){  // loop chayenge temp move hoga and cnt krega total node 
         cout<<temp->data<<" ";
         temp=temp->next;
         cnt++;

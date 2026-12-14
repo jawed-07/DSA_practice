@@ -41,15 +41,15 @@ int lengthOfLL(Node* head){
 }
 
 void checkIfpresent(Node* head, int val){
-    Node* temp=head;
-    while(temp){
-        if(temp->data==val) {
-            cout<<"Present"<<endl;
+    Node* temp=head;  //head khoye nhi esiliy hm sambhal kr rkhenge
+    while(temp){ //loop chalegi
+        if(temp->data==val) {  //agr ye fullfill hua means mil gaya 
+            cout<<"Present"<<endl; // means present hai
             return;
         }
-        temp=temp->next;
+        temp=temp->next;   // nhi to direct yaha ajayega aur loop chalegi
     }
-    cout<<"Not Present"<<endl;
+    cout<<"Not Present"<<endl;  
 }
 
 int main(){

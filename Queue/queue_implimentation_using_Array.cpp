@@ -87,7 +87,3 @@ int main(){
     q.display();
     return 0;
 }
-
-
-
-
